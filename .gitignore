@@ -1,0 +1,13 @@
+# Seguridad - nunca al repositorio
+.env
+
+# Entorno Python
+.venv/
+__pycache__/
+*.pyc
+
+# Base de datos vectorial generada
+data/chroma/
+
+# Streamlit
+.streamlit/secrets.toml
